@@ -6,7 +6,7 @@ authors:
   - given-names: Andrew
     family-names: Robinson
 date-released: 2026-12-17
-version: 1.0.1
+version: 1.0.2
 license: MIT
 repository-code: "https://github.com/andrewrobinson8-blip/claude-conjectures-verifications"
 keywords:
