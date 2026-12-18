@@ -1,25 +1,31 @@
 cff-version: 1.2.0
 message: "If you use these verification reports, reproducible scripts, or replication results, please cite this repository."
-title: "Independent Verifications of Claude Conjectures (Catalog I: #152, #281, #290, #233)"
+title: "Independent Verifications of Claude Conjectures (Catalog I: #4, #5, #29, #72, #152, #233, #281, #290)"
 type: software
 authors:
   - given-names: Andrew
     family-names: Robinson
 date-released: 2026-12-17
-version: 1.0.2
+version: 2.0.0
 license: MIT
 repository-code: "https://github.com/andrewrobinson8-blip/claude-conjectures-verifications"
 keywords:
   - Claude Conjectures
   - computational biology
   - replication
+  - genetic code
+  - Emiliania huxleyi
+  - viral tRNA
   - de novo mutations
   - sarcalumenin
   - MC38
   - MCA205
+  - MCA101
   - neuronal current MRI
   - multi-agent verification
 abstract: >-
-  Reproducible multi-agent computational verifications, external replications,
-  adversarial red-teaming, and primary-source audits of four candidate biological
-  discoveries from Anthropic's Claude Conjectures Catalog I (#152, #281, #290, #233).
+  Reproducible multi-agent computational verifications, deep open-data follow-up
+  studies, adversarial red-teaming, primary-source audits, and Supplementary
+  Figure 7j cross-conjecture meta-audits (Grave Digger & Mock Grader) of eight
+  candidate biological discoveries from Anthropic's Claude Conjectures Catalog I
+  (#4, #5, #29, #72, #152, #233, #281, #290).

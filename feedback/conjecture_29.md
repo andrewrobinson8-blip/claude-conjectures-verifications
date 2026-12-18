@@ -1,0 +1,19 @@
+# Feedback for Claude Conjecture #29
+
+**Conjecture:** [Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon](https://conjectures.claude.com/genome-gazing/29)  
+**Full Report:** [Peer Review](../reports/c29_peer_reviewer.md)  
+**Verified Length:** 3,490 characters
+
+```text
+Independent verification of Conjecture #29 (literature/patent audit, 4 live Logan S3 contigs + 7 homologs, ENA raw-read streaming, Turner-2004 MFE/BHB/splicing tests, RCSB Type II tRNA geometry, XML SVG audit) confirms genuine novelty and extraordinary viral tRNA/insert biology—extended by a 4/4 synthetase-identity discovery—while exposing geometric, circularity, statistical, and reporting defects that leave simultaneous single-codon reading unproven.
+
+WHAT HOLDS UP & ORIGINAL DISCOVERIES
+- Novelty & provenance: Zero prior papers, preprints, or virome catalogs report viral two-looped tRNAs paired to 8-16 nt coding inserts. All 20 refs, 36 runs, 4 BioProjects, GTDB R232 (199,923 exact), RNA-Seq/WGA flags, and SVG bar heights (<=0.002%) verify cleanly.
+- Real biology & BHB refutation: Four live Logan contigs (ERR3281027_59508, SRR29948366_660856, ERR17500359_987, SRR35384741_214819) confirm read-supported 8-nt frameshifting (CGGUGACG) and 9-nt stop-starting (UAACCCGUU, UAGCCCGUU, UAGCCCGUA) inserts 141-1,158 bp downstream of 98-104 nt viral tRNAs with 29-32 nt Type II variable arms (Loop 2) and exact covariation (AACG/CGUU, UACG/CGUA, CGUC/GACG). Archaeal BHB introns are refuted (0/4 canonical 10/10 hBHBh'; shuffled P=0.47-0.92), mRNAs lack T4-like hairpins (-0.064 to -0.129 kcal/mol/nt), and 1-39 nt cis-splicing cannot restore Ala/His at 9-nt capsid sites (0 solutions; 5/6-nt excision works for 8-nt Arg and Val).
+- Unreported 4/4 synthetase concordance: Identity elements match the replaced residue 4/4 times—AlaRS G3:U70+A73 (ERR3281027_59508, SRR29948366_660856), prokaryotic HisRS G-1:C73 without G3:U70 (ERR17500359_987, replacing His), and ArgRS C35+A73 (SRR35384741_214819)—while normal viral ORFs still end in UAA/UAG.
+
+CRITICAL MECHANISTIC, STATISTICAL & REPORTING DEFECTS
+1. Dual geometric refutation of Fig. 1a: (a) 3D distance: 9-nt inserts have 0 unpaired nt between Loop 1 (5 bp) and Loop 2 (4 bp; max P-P ~6.5 A) and 8-nt CGGUGACG has 1 unpaired nt (max ~13 A), vs 31-41 A in archaeal tRNA-Leu (PDB 1WZ2) and 43-52 A in tRNA-Tyr (1H3E, ~15-nt variable arms vs 29-32 nt here) inside a ~10-12 A A-site groove. (b) Topology reversal: Fig. 1a puts 3'-CCA/T-arm left and 5'/D-arm right, making Loop 2 5'-proximal to Loop 1—contradicting Fig. 3a and real tRNAs (5'->L1->L2->3'). Simultaneous uncrossed pairing is impossible; sequential two-step translocation/bypassing (Q1) is far more plausible. (All 5 capsid inserts—incl. a 35-nt frameshift in ERR3281027_2277020—cluster in one 7-aa hydrophilic loop, KD -1.16.)
+2. Circular filter & low power (ev-loops): Keeping Arg tRNAs "if two-looped" guarantees 4/4 (100%) in Figs. 1b/3a by construction. Exact n=5 permutation math (P=0.03=1/30, P=0.20=1/5) proves 4/5 linked 9-/15-nt lineages share the same CG- 3' core (1 non-redundant contrast; P=0.20 null). Prospective predictions failed in 5/6 cases (16.7%); 3/9 long-insert lineages were manually curated; 10-/11-nt co-occurrence was null.
+3. Orphaned analyses & gaps: Report zero-result methods (tRNAscan-SE, 9 ribosome fits, >300 RNA runs, 13-17 kb stop counts, capsid tree, fragment counts, 5 failed predictions); publish insert/tRNA sequences and missing accessions (306 Logan, 3,414 assemblies, 63 runs, PRJNA1475440/1137933); fix dat4 (14-15 vs 14) and 45->59 shifts; substantiate archaeal hosts (ERR17500359 is bacterial WGA; G-1:C73 is shared by bacteria and most archaea). Testing single-residue decoding requires RT-PCR/RNA-seq and cell-free LC-MS/MS.
+```

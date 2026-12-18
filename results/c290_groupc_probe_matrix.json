@@ -1,0 +1,864 @@
+[
+  {
+    "run": "SRR18039188",
+    "label": "Leuven_MCA38_r1",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR180/088/SRR18039188/SRR18039188.fastq.gz",
+    "decomp_mb": 416.2,
+    "elapsed_s": 19.8,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {},
+      "Kras:174:G>A(p.G12D)": {},
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 5
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 1
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 3
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "A": 24,
+        "T": 35
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 26,
+        "A": 43
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "T": 28
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 190,
+        "A": 1
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 4
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 6
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 16,
+        "T": 8
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 10
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 182,
+        "A": 60
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 29
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 16
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 77,
+        "A": 1
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 212
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 74
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 40
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 15
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 109
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 265
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 54
+      }
+    }
+  },
+  {
+    "run": "SRR18039190",
+    "label": "Leuven_MCA38_r2",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR180/090/SRR18039190/SRR18039190.fastq.gz",
+    "decomp_mb": 158.5,
+    "elapsed_s": 15.9,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {},
+      "Kras:174:G>A(p.G12D)": {},
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 5
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 2
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 3
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 9,
+        "A": 10
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "A": 12,
+        "C": 10
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "T": 9
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 56
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 1
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 1
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 7
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 5
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 72,
+        "A": 22
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 10
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 5
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 9,
+        "A": 1
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 57
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 22
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 17
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 4
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 22
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 94
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 12
+      }
+    }
+  },
+  {
+    "run": "SRR20283776",
+    "label": "Curie_MCA101_WT",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR202/076/SRR20283776/SRR20283776_1.fastq.gz",
+    "decomp_mb": 326.2,
+    "elapsed_s": 122.8,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "C": 1
+      },
+      "Kras:174:G>A(p.G12D)": {},
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 19
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 15
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 5
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 63,
+        "A": 54
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "A": 40,
+        "C": 34
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "T": 28,
+        "G": 22
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 50,
+        "T": 43
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 13
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 14
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 12,
+        "T": 9
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 9
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 183
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 71,
+        "C": 61
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 79
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 234
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 325
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 182
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 80
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 204
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 138
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 759,
+        "C": 1
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 28
+      }
+    }
+  },
+  {
+    "run": "SRR20283779",
+    "label": "Curie_MCA101_OVA",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR202/079/SRR20283779/SRR20283779_1.fastq.gz",
+    "decomp_mb": 607.3,
+    "elapsed_s": 125.5,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {},
+      "Kras:174:G>A(p.G12D)": {},
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 21
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 15
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 14
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 175,
+        "A": 193
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 120,
+        "A": 112
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "G": 74,
+        "T": 74
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "T": 216,
+        "C": 208
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 29
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 27
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "T": 15,
+        "G": 6
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 7
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 358
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "C": 92,
+        "G": 82
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 188
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 637
+      },
+      "Srsf1:774:C>G(p.H247D)": {
+        "C": 1
+      },
+      "Ppia:952:G>T(GrpA)": {
+        "G": 898
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 564,
+        "A": 1
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 159
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 384
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 294
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 1185
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 165,
+        "T": 1
+      }
+    }
+  },
+  {
+    "run": "SRR20283818",
+    "label": "Curie_MCAOVA_r1",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR202/018/SRR20283818/SRR20283818_1.fastq.gz",
+    "decomp_mb": 388.7,
+    "elapsed_s": 126.0,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "C": 1,
+        "G": 1
+      },
+      "Kras:174:G>A(p.G12D)": {
+        "G": 1
+      },
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 24
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 15
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 6
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 163,
+        "A": 183
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "A": 53,
+        "C": 49
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "T": 80,
+        "G": 75
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "T": 175,
+        "C": 181
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 9
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 9
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "T": 2,
+        "G": 1
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 1
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 278,
+        "A": 1
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "C": 96,
+        "G": 115
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 252
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 281
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 1154
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 230
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 158
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 363
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 474,
+        "C": 1
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 1192,
+        "A": 1
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 102
+      }
+    }
+  },
+  {
+    "run": "SRR20283799",
+    "label": "Curie_MCAOVA_r2",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR202/099/SRR20283799/SRR20283799_1.fastq.gz",
+    "decomp_mb": 426.2,
+    "elapsed_s": 124.7,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "C": 2
+      },
+      "Kras:174:G>A(p.G12D)": {},
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 18
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 14
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 2
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 49,
+        "A": 55
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 32,
+        "A": 25
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "G": 31,
+        "T": 36
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "T": 41,
+        "C": 50
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 8
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 9
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "T": 14,
+        "G": 4
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 10
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 305
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "C": 80,
+        "G": 92
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 77
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 151,
+        "A": 1
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 551
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 153
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 157
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 296
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 169
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 798
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 30
+      }
+    }
+  },
+  {
+    "run": "SRR20283780",
+    "label": "Curie_MC38_CtrlA",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR202/080/SRR20283780/SRR20283780_1.fastq.gz",
+    "decomp_mb": 397.7,
+    "elapsed_s": 128.8,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "G": 4
+      },
+      "Kras:174:G>A(p.G12D)": {
+        "G": 4
+      },
+      "Trp53:881:G>T(p.G242V)": {
+        "T": 3
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 1
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "T": 4,
+        "G": 5
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 123
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 110
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "G": 74
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 143
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 17
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 19
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 5
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 5
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 389
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 228
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 120
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 546
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "T": 196,
+        "G": 206
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 211,
+        "T": 201,
+        "C": 1
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 80
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 301
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 175
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 623,
+        "C": 1
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 20
+      }
+    }
+  },
+  {
+    "run": "ERR10322281",
+    "label": "Ref_GrpA_Keraf",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR103/081/ERR10322281/ERR10322281_1.fastq.gz",
+    "decomp_mb": 735.1,
+    "elapsed_s": 128.9,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "G": 1
+      },
+      "Kras:174:G>A(p.G12D)": {
+        "G": 1
+      },
+      "Trp53:881:G>T(p.G242V)": {
+        "T": 17
+      },
+      "Trp53:890:G>T(p.R245L)": {},
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "T": 6,
+        "G": 3
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 538,
+        "C": 1
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 129
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "G": 205
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 621
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 19
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 19
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 32
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 38
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 623
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 330
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 540
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 614
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 603,
+        "T": 121
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 406,
+        "T": 108
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 159
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 102
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 497
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 1057
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 221
+      }
+    }
+  },
+  {
+    "run": "SRR18268260",
+    "label": "Ref_GrpB_MCA205",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR182/060/SRR18268260/SRR18268260_1.fastq.gz",
+    "decomp_mb": 1134.4,
+    "elapsed_s": 126.6,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "G": 3
+      },
+      "Kras:174:G>A(p.G12D)": {
+        "G": 3
+      },
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 30
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "T": 15,
+        "G": 28
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {
+        "G": 26
+      },
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 691
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 448,
+        "A": 1
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "G": 378
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 686
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 41
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 39
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 99
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {
+        "G": 73
+      },
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 383
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 1020
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 413
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 375,
+        "A": 1
+      },
+      "Srsf1:774:C>G(p.H247D)": {
+        "C": 1
+      },
+      "Ppia:952:G>T(GrpA)": {
+        "G": 619
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 543
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 647,
+        "T": 214
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "A": 824,
+        "C": 864,
+        "T": 1
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 450
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 3648,
+        "C": 1
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 298
+      }
+    }
+  },
+  {
+    "run": "SRR13594944",
+    "label": "Ref_4th_Duke",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR135/044/SRR13594944/SRR13594944_1.fastq.gz",
+    "decomp_mb": 218.0,
+    "elapsed_s": 49.8,
+    "counts": {
+      "Kras:176:G>C(p.G13R)": {
+        "G": 2
+      },
+      "Kras:174:G>A(p.G12D)": {
+        "G": 2
+      },
+      "Trp53:881:G>T(p.G242V)": {
+        "G": 10
+      },
+      "Trp53:890:G>T(p.R245L)": {
+        "G": 9
+      },
+      "Ptpn11:1633:G>T(p.G507V)": {},
+      "Pkm:1067:T>A(p.L258Q)": {
+        "T": 114
+      },
+      "Hnrnpa1:389:C>A(p.T103N)": {
+        "C": 62
+      },
+      "Eef1g:338:G>T(p.G56C)": {
+        "G": 109
+      },
+      "Hsp90ab1:2165:C>T(p.G687G)": {
+        "C": 198
+      },
+      "Hnrnpa1:834:T>A(p.G251G)": {
+        "T": 6
+      },
+      "Hnrnpa1:835:G>A(p.G252S)": {
+        "G": 6
+      },
+      "Fn1:6191:G>T(p.R2000L)": {
+        "G": 2
+      },
+      "Fn1:5483:G>A(p.R1764Q)": {},
+      "Rps27a:508:G>A(p.C126Y)": {
+        "G": 130
+      },
+      "Rps6:209:G>C(p.G42R)": {
+        "G": 299
+      },
+      "Ldha:863:T>G(p.L207R)": {
+        "T": 72
+      },
+      "Npm1:904:C>A(p.F226L)": {
+        "C": 103
+      },
+      "Srsf1:774:C>G(p.H247D)": {},
+      "Ppia:952:G>T(GrpA)": {
+        "G": 178
+      },
+      "Npm1:575:G>T(GrpA)": {
+        "G": 90
+      },
+      "Actg1:612:G>T(GrpB_MCA205)": {
+        "G": 128
+      },
+      "Rpl8:126:C>A(GrpB_MCA205)": {
+        "C": 252
+      },
+      "Hspa8:844:A>C(GrpB_MCA205)": {
+        "A": 95
+      },
+      "Eef1a1:1241:G>A(4thTumor)": {
+        "G": 408,
+        "A": 405
+      },
+      "Tubb5:478:G>T(4thTumor)": {
+        "G": 31,
+        "T": 28
+      }
+    }
+  }
+]
